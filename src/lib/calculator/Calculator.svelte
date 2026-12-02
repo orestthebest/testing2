@@ -6,9 +6,9 @@
 	/** @type {number | null} */
 	let ergebnis = $state(null);
 
-	function addieren() {
-		ergebnis = add(Number(zahl1), Number(zahl2));
-	}
+function addieren() {
+	ergebnis = add(Number(zahl1 ?? 0), Number(zahl2 ?? 0));
+}
 </script>
 
 <div class="mx-auto mt-10 flex max-w-xs flex-col gap-3">
