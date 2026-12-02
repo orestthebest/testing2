@@ -25,7 +25,7 @@ describe('add', () => {
 	});
 
 	// a test that is EXPECTED to fail (shows as passed because it fails)
-	it('wrong expectation fails', () => {
+	it.fails('wrong expectation fails', () => {
 		expect(add(2, 2)).toBe(5);
 	});
 });
